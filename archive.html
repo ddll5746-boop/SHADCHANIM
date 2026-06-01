@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ארכיון — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="archive.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="archive-page">
+
+        <section class="archive-hero">
+          <h1 class="archive-hero__title">ארכיון</h1>
+          <p class="archive-hero__subtitle">הצעות, פרופילים ומשימות שנסגרו או הועברו לארכיון — ניתן לשחזר</p>
+        </section>
+
+        <section class="archive-stats">
+          <article class="archive-stat">
+            <div class="archive-stat__label">הצעות בארכיון</div>
+            <div class="archive-stat__value">47</div>
+          </article>
+          <article class="archive-stat">
+            <div class="archive-stat__label">בחורים</div>
+            <div class="archive-stat__value">12</div>
+          </article>
+          <article class="archive-stat">
+            <div class="archive-stat__label">בחורות</div>
+            <div class="archive-stat__value">15</div>
+          </article>
+          <article class="archive-stat">
+            <div class="archive-stat__label">משימות</div>
+            <div class="archive-stat__value">89</div>
+          </article>
+        </section>
+
+        <input type="radio" name="arch-tab" id="arch-offers" checked hidden />
+        <input type="radio" name="arch-tab" id="arch-boys" hidden />
+        <input type="radio" name="arch-tab" id="arch-girls" hidden />
+        <input type="radio" name="arch-tab" id="arch-tasks" hidden />
+
+        <nav class="archive-tabs" aria-label="סוג ארכיון">
+          <label class="archive-tabs__label" for="arch-offers">הצעות</label>
+          <label class="archive-tabs__label" for="arch-boys">בחורים</label>
+          <label class="archive-tabs__label" for="arch-girls">בחורות</label>
+          <label class="archive-tabs__label" for="arch-tasks">משימות</label>
+        </nav>
+
+        <div class="archive-panels">
+
+          <section class="archive-panel" id="arch-panel-offers">
+            <div class="archive-panel__header">הצעות בארכיון</div>
+            <div class="archive-panel__body">
+              <table class="archive-table">
+                <thead>
+                  <tr>
+                    <th>מס' הצעה</th>
+                    <th>בחור / בחורה</th>
+                    <th>סיבה</th>
+                    <th>תאריך סגירה</th>
+                    <th>שדכן</th>
+                    <th>פעולה</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#1156</td>
+                    <td>משה שטיין × חנה רוזן</td>
+                    <td><span class="arch-tag arch-tag--success">הסתיים בהצלחה</span></td>
+                    <td>15/05/2026</td>
+                    <td>שדכן דוד</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>#1142</td>
+                    <td>יעקב כהן × שרה לוי</td>
+                    <td><span class="arch-tag arch-tag--cancel">בוטלה — צד הבחורה</span></td>
+                    <td>10/05/2026</td>
+                    <td>גב' רחל</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>#1098</td>
+                    <td>אהרון לוי × לאה גולד</td>
+                    <td><span class="arch-tag arch-tag--cancel">בוטלה — צד הבחור</span></td>
+                    <td>22/04/2026</td>
+                    <td>שדכן משה</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>#1055</td>
+                    <td>דוד פרידמן × רבקה שפירא</td>
+                    <td><span class="arch-tag arch-tag--hold">הוקפאה</span></td>
+                    <td>01/04/2026</td>
+                    <td>שדכן דוד</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="archive-panel" id="arch-panel-boys">
+            <div class="archive-panel__header">בחורים בארכיון</div>
+            <div class="archive-panel__body">
+              <table class="archive-table">
+                <thead>
+                  <tr>
+                    <th>שם</th>
+                    <th>גיל</th>
+                    <th>עיר</th>
+                    <th>סיבה</th>
+                    <th>תאריך</th>
+                    <th>פעולה</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>אליהו מזרחי</td>
+                    <td>23</td>
+                    <td>ירושלים</td>
+                    <td><span class="arch-tag arch-tag--success">נשוי</span></td>
+                    <td>20/04/2026</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>בנימין וייס</td>
+                    <td>22</td>
+                    <td>בני ברק</td>
+                    <td><span class="arch-tag arch-tag--hold">לא פעיל</span></td>
+                    <td>10/03/2026</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="archive-panel" id="arch-panel-girls">
+            <div class="archive-panel__header">בחורות בארכיון</div>
+            <div class="archive-panel__body">
+              <table class="archive-table">
+                <thead>
+                  <tr>
+                    <th>שם</th>
+                    <th>גיל</th>
+                    <th>עיר</th>
+                    <th>סיבה</th>
+                    <th>תאריך</th>
+                    <th>פעולה</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>תמר אברהם</td>
+                    <td>21</td>
+                    <td>מודיעין עילית</td>
+                    <td><span class="arch-tag arch-tag--success">נשואה</span></td>
+                    <td>18/05/2026</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>יהודית כץ</td>
+                    <td>20</td>
+                    <td>בית שמש</td>
+                    <td><span class="arch-tag arch-tag--hold">עזבה סמינר</span></td>
+                    <td>05/02/2026</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="archive-panel" id="arch-panel-tasks">
+            <div class="archive-panel__header">משימות בארכיון</div>
+            <div class="archive-panel__body">
+              <table class="archive-table">
+                <thead>
+                  <tr>
+                    <th>משימה</th>
+                    <th>שיוך</th>
+                    <th>סטטוס</th>
+                    <th>הושלמה</th>
+                    <th>אחראי</th>
+                    <th>פעולה</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>לפתוח הצעה — המלצת מערכת</td>
+                    <td>הצעה #1250</td>
+                    <td><span class="arch-tag arch-tag--success">הושלמה</span></td>
+                    <td>31/05/2026</td>
+                    <td>שדכן משה</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>שליחת PDF להורים</td>
+                    <td>ראובן כהן</td>
+                    <td><span class="arch-tag arch-tag--success">הושלמה</span></td>
+                    <td>28/05/2026</td>
+                    <td>שדכן דוד</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                  <tr>
+                    <td>בירור אצל רב</td>
+                    <td>יוסף גולד</td>
+                    <td><span class="arch-tag arch-tag--cancel">בוטלה</span></td>
+                    <td>15/05/2026</td>
+                    <td>גב' רחל</td>
+                    <td><button type="button" class="arch-restore">שחזר</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

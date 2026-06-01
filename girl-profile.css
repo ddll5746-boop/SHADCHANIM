@@ -1,0 +1,493 @@
+/* ===== משתנים — ערכת ורוד/סגול לכרטיס בחורה ===== */
+:root {
+  --bg-page: #dce3ea;
+  --white: #ffffff;
+
+  --pink: #d45ba5;
+  --pink-border: #c94d96;
+  --purple-dark: #5e3d8c;
+  --purple-medium: #7d6baf;
+  --purple-light: #a898c8;
+
+  --yellow: #e8b923;
+  --orange: #e67e22;
+  --green: #4caf50;
+
+  --text-primary: #1a1a1a;
+  --text-muted: #6b7c8f;
+  --border-light: #d0d8e0;
+
+  --radius: 8px;
+  --radius-sm: 5px;
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== בסיס ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Heebo", sans-serif;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  direction: rtl;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* ===== פריסה ===== */
+.page {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  grid-template-areas: "content sidebar";
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  align-items: start;
+}
+
+.content {
+  grid-area: content;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ===== סרגל צד ===== */
+.sidebar {
+  grid-area: sidebar;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  flex: 1;
+  padding: 6px 4px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-delete {
+  background: var(--orange);
+  color: var(--white);
+}
+
+.btn-yellow {
+  background: var(--yellow);
+  color: var(--text-primary);
+}
+
+.sidebar-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.sidebar-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.sidebar-card--tasks .sidebar-card__header {
+  background: var(--yellow);
+  color: var(--text-primary);
+}
+
+.sidebar-card--suggestions .sidebar-card__header {
+  background: var(--green);
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.35);
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.sidebar-card__body {
+  background: var(--white);
+  min-height: 120px;
+  border: 2px solid;
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.sidebar-card--tasks .sidebar-card__body {
+  border-color: var(--yellow);
+}
+
+.sidebar-card--suggestions .sidebar-card__body {
+  border-color: var(--green);
+}
+
+/* ===== כותרת פרופיל ===== */
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--pink);
+  color: var(--white);
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 12px;
+}
+
+.profile-header__info {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.profile-header__name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile-header__age {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.profile-header__contacts {
+  display: flex;
+  gap: 12px;
+}
+
+.contact-icon {
+  color: var(--white);
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+
+.contact-icon:hover {
+  opacity: 1;
+}
+
+/* ===== כרטיסים ===== */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.card--personal {
+  margin-top: 0;
+}
+
+.card__header {
+  padding: 8px 16px;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card__header--medium {
+  background: var(--pink);
+}
+
+.card__header--purple-dark {
+  background: var(--purple-dark);
+}
+
+.card__header--purple-medium {
+  background: var(--purple-medium);
+}
+
+.card__header--light {
+  background: var(--purple-light);
+}
+
+.card__body {
+  background: var(--white);
+  border: 2px solid;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px 20px;
+}
+
+.card--personal .card__body {
+  border-color: var(--pink-border);
+}
+
+.card--family .card__body {
+  border-color: var(--purple-dark);
+}
+
+.card--communication .card__body {
+  border-color: var(--purple-medium);
+}
+
+.card--additional .card__body {
+  border-color: var(--purple-light);
+}
+
+/* ===== תת-סקציות ===== */
+.subsection {
+  margin-bottom: 4px;
+}
+
+.subsection__title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pink);
+  margin-bottom: 10px;
+  padding-right: 8px;
+  border-right: 3px solid var(--pink);
+  line-height: 1.3;
+}
+
+.card--family .subsection__title {
+  color: var(--purple-dark);
+  border-right-color: var(--purple-dark);
+}
+
+.card--communication .subsection__title {
+  color: var(--purple-medium);
+  border-right-color: var(--purple-medium);
+}
+
+.card--additional .subsection__title {
+  color: var(--purple-light);
+  border-right-color: var(--purple-light);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-light);
+  margin: 14px 0;
+}
+
+/* ===== שדות ===== */
+.field-grid {
+  display: grid;
+  gap: 12px 16px;
+}
+
+.field-grid--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.field-grid--5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.field-grid--6 {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.field--span2 {
+  grid-column: span 2;
+}
+
+.field__label {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.field__value {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.text-block {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.text-inline {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.numbered-list {
+  padding-right: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.numbered-list li {
+  margin-bottom: 4px;
+}
+
+.reference-table {
+  font-size: 13px;
+}
+
+.reference-table__header,
+.reference-table__row {
+  display: grid;
+  grid-template-columns: 80px 1fr 120px 1fr;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.reference-table__header {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.reference-table__row {
+  font-weight: 600;
+}
+
+.reference-table__row + .reference-table__row {
+  border-top: 1px solid var(--border-light);
+}
+
+.financial-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.financial-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.financial-item__amount {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.documents-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.doc-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  background: #f8eef3;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  color: var(--pink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.doc-link:hover {
+  background: #f0e0ea;
+}
+
+.doc-link--photo {
+  width: 80px;
+  height: 60px;
+  justify-content: center;
+  background: #f5eef8;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "sidebar";
+  }
+
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .sidebar-actions {
+    width: 100%;
+  }
+
+  .sidebar-card {
+    flex: 1;
+    min-width: 160px;
+  }
+
+  .field-grid--6,
+  .field-grid--5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .financial-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 12px;
+  }
+
+  .field-grid--6,
+  .field-grid--5,
+  .field-grid--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .field--span2 {
+    grid-column: span 2;
+  }
+
+  .reference-table__header,
+  .reference-table__row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

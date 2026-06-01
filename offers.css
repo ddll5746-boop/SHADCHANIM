@@ -1,0 +1,516 @@
+/* ===== משתני דף הצעות ===== */
+:root {
+  --offer-teal: #1a4d7c;
+  --offer-teal-light: #2d6a9f;
+  --offer-pink: #d45ba5;
+  --offer-green: #4caf50;
+  --offer-green-dark: #388e3c;
+  --offer-yellow: #e8b923;
+  --offer-orange: #e67e22;
+  --offer-red: #d32f2f;
+  --offer-purple: #8b5fbf;
+  --offer-white: #ffffff;
+  --offer-muted: #6b7c8f;
+  --offer-border: #d0d8e0;
+  --offer-radius: 8px;
+  --offer-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.offers-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== כותרת ===== */
+.offers-hero {
+  background: var(--offer-white);
+  border-radius: var(--offer-radius);
+  box-shadow: var(--offer-shadow);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.offers-hero__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--offer-teal);
+  margin: 0 0 4px;
+}
+
+.offers-hero__subtitle {
+  font-size: 14px;
+  color: var(--offer-muted);
+  margin: 0;
+}
+
+.offers-hero__btn {
+  padding: 8px 18px;
+  background: var(--offer-green);
+  color: #fff;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.offers-hero__btn:hover {
+  opacity: 0.88;
+}
+
+/* ===== סטטיסטיקות ===== */
+.offers-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.offers-stat {
+  background: var(--offer-white);
+  border-radius: var(--offer-radius);
+  box-shadow: var(--offer-shadow);
+  padding: 14px 16px;
+  text-align: center;
+  border-top: 4px solid;
+}
+
+.offers-stat--active { border-top-color: var(--offer-green); }
+.offers-stat--pending { border-top-color: var(--offer-yellow); }
+.offers-stat--meeting { border-top-color: var(--offer-teal-light); }
+.offers-stat--closed { border-top-color: var(--offer-muted); }
+
+.offers-stat__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--offer-teal);
+  margin-bottom: 6px;
+}
+
+.offers-stat__value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.offers-stat--active .offers-stat__value { color: var(--offer-green); }
+.offers-stat--pending .offers-stat__value { color: var(--offer-yellow); }
+.offers-stat--meeting .offers-stat__value { color: var(--offer-teal-light); }
+.offers-stat--closed .offers-stat__value { color: var(--offer-muted); }
+
+.offers-stat__hint {
+  font-size: 11px;
+  color: var(--offer-muted);
+}
+
+/* ===== פריסה ===== */
+.offers-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+  align-items: start;
+}
+
+.offers-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== פילטרים ===== */
+.offers-filters-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.offers-filters-header {
+  background: var(--offer-teal);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--offer-radius);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--offer-shadow);
+}
+
+.offers-filters {
+  background: var(--offer-white);
+  border: 1px solid var(--offer-border);
+  border-radius: var(--offer-radius);
+  box-shadow: var(--offer-shadow);
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.filter-group--wide {
+  flex: 1;
+  min-width: 160px;
+}
+
+.filter-group__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--offer-muted);
+}
+
+.filter-group select,
+.filter-group input {
+  padding: 6px 10px;
+  border: 1px solid var(--offer-border);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  background: #fff;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--offer-teal);
+  border-radius: 6px;
+  background: var(--offer-teal);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn--ghost {
+  background: #fff;
+  color: var(--offer-teal);
+}
+
+/* ===== טבלה ===== */
+.offers-table-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.offers-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--offer-green);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--offer-radius);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--offer-shadow);
+}
+
+.offers-table-header__count {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.offers-table-body {
+  background: var(--offer-white);
+  border: 1px solid var(--offer-border);
+  border-radius: var(--offer-radius);
+  box-shadow: var(--offer-shadow);
+  overflow-x: auto;
+}
+
+.offers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.offers-table thead th {
+  text-align: right;
+  padding: 10px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--offer-muted);
+  background: #f5f7fa;
+  border-bottom: 1px solid var(--offer-border);
+  white-space: nowrap;
+}
+
+.offers-table tbody tr {
+  border-bottom: 1px solid var(--offer-border);
+  transition: background 0.12s;
+}
+
+.offers-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.offers-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.offers-table tbody td {
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+.offer-id {
+  font-weight: 700;
+  color: var(--offer-teal);
+  font-size: 13px;
+}
+
+.offer-id__auto {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--offer-green);
+}
+
+/* ===== זוג ===== */
+.offer-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.person-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  width: fit-content;
+  transition: opacity 0.15s;
+}
+
+.person-link:hover {
+  opacity: 0.85;
+}
+
+.person-link--boy {
+  background: #e8f0f8;
+  color: var(--offer-teal);
+  border: 1px solid #b8cfe0;
+}
+
+.person-link--girl {
+  background: #fce8f2;
+  color: var(--offer-pink);
+  border: 1px solid #e8b0cc;
+}
+
+.person-link__label {
+  font-size: 10px;
+  opacity: 0.75;
+}
+
+/* ===== ציון התאמה ===== */
+.match-score-pill {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 10px;
+  background: #eef7f7;
+  border: 1px solid #b8d8d8;
+  border-radius: 6px;
+  min-width: 52px;
+}
+
+.match-score-pill__value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4a9a9a;
+  line-height: 1.2;
+}
+
+.match-score-pill__label {
+  font-size: 9px;
+  color: var(--offer-muted);
+}
+
+.match-score-pill--high .match-score-pill__value { color: var(--offer-green-dark); }
+.match-score-pill--low .match-score-pill__value { color: var(--offer-orange); }
+
+/* ===== סטטוס הצעה ===== */
+.offer-status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.offer-status--new { background: #e3f2fd; color: #1565c0; }
+.offer-status--check { background: #fff3e0; color: #e65100; }
+.offer-status--one-side { background: #f3e5f5; color: #7b1fa2; }
+.offer-status--both { background: #e8f5e9; color: #2e7d32; }
+.offer-status--meeting { background: #e0f2f1; color: #00695c; }
+.offer-status--closed { background: #f5f5f5; color: #757575; }
+.offer-status--cancel { background: #ffebee; color: #c62828; }
+
+/* ===== שלב / תאריכים ===== */
+.offer-stage {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.offer-date {
+  font-size: 11px;
+  color: var(--offer-muted);
+}
+
+.offer-date--recent {
+  color: var(--offer-teal-light);
+  font-weight: 500;
+}
+
+/* ===== שדכן ===== */
+.shadchan-name {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== פעולות ===== */
+.row-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.row-action {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--offer-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--offer-muted);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.12s;
+}
+
+.row-action:hover {
+  background: #eef3f7;
+  color: var(--offer-teal);
+}
+
+/* ===== סרגל צד ===== */
+.offers-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-block__header {
+  background: var(--offer-teal);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: var(--offer-radius);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--offer-shadow);
+}
+
+.sidebar-block__header--green {
+  background: var(--offer-green);
+}
+
+.sidebar-block__body {
+  background: var(--offer-white);
+  border: 1px solid var(--offer-border);
+  border-radius: var(--offer-radius);
+  box-shadow: var(--offer-shadow);
+  padding: 10px;
+}
+
+.mini-offer {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--offer-border);
+}
+
+.mini-offer:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.mini-offer:first-child {
+  padding-top: 0;
+}
+
+.mini-offer__pair {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+
+.mini-offer__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 10px;
+  color: var(--offer-muted);
+}
+
+/* ===== רספונסיביות ===== */
+@media (max-width: 960px) {
+  .offers-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .offers-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .offers-page {
+    padding: 0 12px;
+  }
+
+  .offers-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+}

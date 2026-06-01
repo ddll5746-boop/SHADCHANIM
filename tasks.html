@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>משימות — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="tasks.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="tasks-page">
+
+        <section class="tasks-hero">
+          <div class="tasks-hero__text">
+            <h1 class="tasks-hero__title">ניהול משימות</h1>
+            <p class="tasks-hero__subtitle">מעקב אחר משימות, שיוך לבחורים / בחורות / הצעות, סטטוס וזמני ביצוע</p>
+          </div>
+          <button type="button" class="tasks-hero__btn">+ משימה חדשה</button>
+        </section>
+
+        <section class="tasks-stats">
+          <article class="tasks-stat tasks-stat--open">
+            <div class="tasks-stat__label">משימות פתוחות</div>
+            <div class="tasks-stat__value">7</div>
+            <div class="tasks-stat__hint">מתוך 24 סה"כ החודש</div>
+          </article>
+          <article class="tasks-stat tasks-stat--urgent">
+            <div class="tasks-stat__label">דחוף / באיחור</div>
+            <div class="tasks-stat__value">3</div>
+            <div class="tasks-stat__hint">דורש טיפול מיידי</div>
+          </article>
+          <article class="tasks-stat tasks-stat--today">
+            <div class="tasks-stat__label">לביצוע היום</div>
+            <div class="tasks-stat__value">5</div>
+            <div class="tasks-stat__hint">עד סוף היום</div>
+          </article>
+          <article class="tasks-stat tasks-stat--done">
+            <div class="tasks-stat__label">הושלמו השבוע</div>
+            <div class="tasks-stat__value">11</div>
+            <div class="tasks-stat__hint">82% שיעור השלמה</div>
+          </article>
+        </section>
+
+        <div class="tasks-layout">
+
+          <div class="tasks-main">
+
+            <div class="tasks-filters-wrap">
+              <div class="tasks-filters-header">סינון וחיפוש</div>
+              <div class="tasks-filters">
+                <div class="filter-group filter-group--wide">
+                  <label class="filter-group__label" for="task-search">חיפוש</label>
+                  <input type="search" id="task-search" placeholder="חפש לפי שם משימה, בחור, בחורה..." />
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-status">סטטוס</label>
+                  <select id="filter-status">
+                    <option value="">הכל</option>
+                    <option>חדשה</option>
+                    <option>בטיפול</option>
+                    <option>ממתינה לתשובה</option>
+                    <option>הושלמה</option>
+                    <option>בוטלה</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-link">שיוך</label>
+                  <select id="filter-link">
+                    <option value="">הכל</option>
+                    <option>בחור</option>
+                    <option>בחורה</option>
+                    <option>הצעה</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-priority">עדיפות</label>
+                  <select id="filter-priority">
+                    <option value="">הכל</option>
+                    <option>גבוהה</option>
+                    <option>בינונית</option>
+                    <option>נמוכה</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-due">זמן לביצוע</label>
+                  <select id="filter-due">
+                    <option value="">הכל</option>
+                    <option>היום</option>
+                    <option>השבוע</option>
+                    <option>באיחור</option>
+                  </select>
+                </div>
+                <button type="button" class="filter-btn">סנן</button>
+                <button type="button" class="filter-btn filter-btn--ghost">נקה</button>
+              </div>
+            </div>
+
+            <div class="tasks-table-wrap">
+              <div class="tasks-table-header">
+                <span>רשימת משימות</span>
+                <span class="tasks-table-header__count">7 משימות פתוחות</span>
+              </div>
+              <div class="tasks-table-body">
+                <table class="tasks-table">
+                  <thead>
+                    <tr>
+                      <th class="tasks-table__check"></th>
+                      <th>משימה</th>
+                      <th>שיוך</th>
+                      <th>סטטוס</th>
+                      <th>זמן לביצוע</th>
+                      <th>עדיפות</th>
+                      <th>אחראי</th>
+                      <th>פעולות</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">להתקשר לאב של ראובן כהן</div>
+                        <div class="tasks-table__desc">בירור נוסף לגבי ישיבה ופרמטרים כלכליים</div>
+                      </td>
+                      <td>
+                        <a href="boy-profile.html" class="link-tag link-tag--boy">
+                          <span class="link-tag__type">בחור</span> ראובן כהן
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--progress">בטיפול</span></td>
+                      <td>
+                        <div class="due-time due-time--overdue">
+                          <span class="due-time__label">באיחור</span>
+                          <span class="due-time__date">01/06/2026</span>
+                          <span class="due-time__hour">18:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--high"><span class="priority__dot"></span> גבוהה</span></td>
+                      <td><span class="assignee">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">לעדכן תמונות בכרטיס שרה לוי</div>
+                        <div class="tasks-table__desc">המשפחה שלחה תמונות חדשות — להעלות למערכת</div>
+                      </td>
+                      <td>
+                        <a href="girl-profile.html" class="link-tag link-tag--girl">
+                          <span class="link-tag__type">בחורה</span> שרה לוי
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--new">חדשה</span></td>
+                      <td>
+                        <div class="due-time due-time--today">
+                          <span class="due-time__label">היום</span>
+                          <span class="due-time__date">01/06/2026</span>
+                          <span class="due-time__hour">22:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--medium"><span class="priority__dot"></span> בינונית</span></td>
+                      <td><span class="assignee">שדכן רחל</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">לתאם פגישה — ראובן כהן × שרה לוי</div>
+                        <div class="tasks-table__desc">שני הצדדים אישרו — לתאם מועד ומקום</div>
+                      </td>
+                      <td>
+                        <a href="#" class="link-tag link-tag--offer">
+                          <span class="link-tag__type">הצעה</span> #1247
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--waiting">ממתינה לתשובה</span></td>
+                      <td>
+                        <div class="due-time due-time--today">
+                          <span class="due-time__label">היום</span>
+                          <span class="due-time__date">01/06/2026</span>
+                          <span class="due-time__hour">20:30</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--high"><span class="priority__dot"></span> גבוהה</span></td>
+                      <td><span class="assignee">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">בירור אצל מג"ש — יוסף גולד</div>
+                        <div class="tasks-table__desc">לקבל המלצה מהרב אברהם, ישיבת מיר</div>
+                      </td>
+                      <td>
+                        <a href="boy-profile.html" class="link-tag link-tag--boy">
+                          <span class="link-tag__type">בחור</span> יוסף גולד
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--progress">בטיפול</span></td>
+                      <td>
+                        <div class="due-time due-time--soon">
+                          <span class="due-time__date">03/06/2026</span>
+                          <span class="due-time__hour">10:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--medium"><span class="priority__dot"></span> בינונית</span></td>
+                      <td><span class="assignee">שדכן משה</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">לשלוח סיכום הצעה #1189 להורים</div>
+                        <div class="tasks-table__desc">הצעה בין דוד פרידמן לרבקה שפירא — PDF</div>
+                      </td>
+                      <td>
+                        <a href="#" class="link-tag link-tag--offer">
+                          <span class="link-tag__type">הצעה</span> #1189
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--new">חדשה</span></td>
+                      <td>
+                        <div class="due-time due-time--soon">
+                          <span class="due-time__date">04/06/2026</span>
+                          <span class="due-time__hour">14:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--low"><span class="priority__dot"></span> נמוכה</span></td>
+                      <td><span class="assignee">שדכן רחל</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" aria-label="סמן כהושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">לעדכן פרמטרים — מירים כהן</div>
+                        <div class="tasks-table__desc">שינוי בציפיות כלכליות לפי שיחה עם האם</div>
+                      </td>
+                      <td>
+                        <a href="girl-profile.html" class="link-tag link-tag--girl">
+                          <span class="link-tag__type">בחורה</span> מירים כהן
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--progress">בטיפול</span></td>
+                      <td>
+                        <div class="due-time due-time--soon">
+                          <span class="due-time__date">05/06/2026</span>
+                          <span class="due-time__hour">09:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--medium"><span class="priority__dot"></span> בינונית</span></td>
+                      <td><span class="assignee">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="tasks-table__check"><input type="checkbox" checked aria-label="הושלם" /></td>
+                      <td>
+                        <div class="tasks-table__title">לפתוח הצעה חדשה — המלצת מערכת</div>
+                        <div class="tasks-table__desc">ציון התאמה 94% — ראובן כהן × שרה לוי</div>
+                      </td>
+                      <td>
+                        <a href="#" class="link-tag link-tag--offer">
+                          <span class="link-tag__type">הצעה</span> #1250
+                        </a>
+                      </td>
+                      <td><span class="status-badge status-badge--done">הושלמה</span></td>
+                      <td>
+                        <div class="due-time">
+                          <span class="due-time__date">31/05/2026</span>
+                          <span class="due-time__hour">16:00</span>
+                        </div>
+                      </td>
+                      <td><span class="priority priority--high"><span class="priority__dot"></span> גבוהה</span></td>
+                      <td><span class="assignee">שדכן משה</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                          <button type="button" class="row-action" title="סמן הושלם">✓</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+
+          <aside class="tasks-sidebar">
+            <div class="sidebar-block">
+              <div class="sidebar-block__header sidebar-block__header--urgent">דחוף להיום</div>
+              <div class="sidebar-block__body">
+                <article class="mini-task">
+                  <div class="mini-task__title">להתקשר לאב של ראובן כהן</div>
+                  <div class="mini-task__meta">
+                    <span class="status-badge status-badge--progress">בטיפול</span>
+                    <span class="due-time__label" style="background:#ffebee;color:#d32f2f;">באיחור</span>
+                    <span>18:00</span>
+                  </div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__title">לתאם פגישה #1247</div>
+                  <div class="mini-task__meta">
+                    <span class="status-badge status-badge--waiting">ממתינה</span>
+                    <span>20:30</span>
+                  </div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__title">לעדכן תמונות — שרה לוי</div>
+                  <div class="mini-task__meta">
+                    <span class="status-badge status-badge--new">חדשה</span>
+                    <span>22:00</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <div class="sidebar-block__header">לפי סטטוס</div>
+              <div class="sidebar-block__body">
+                <article class="mini-task">
+                  <div class="mini-task__title">חדשות</div>
+                  <div class="mini-task__meta"><strong>2</strong> משימות</div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__title">בטיפול</div>
+                  <div class="mini-task__meta"><strong>3</strong> משימות</div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__title">ממתינות לתשובה</div>
+                  <div class="mini-task__meta"><strong>1</strong> משימה</div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__title">הושלמו השבוע</div>
+                  <div class="mini-task__meta"><strong>11</strong> משימות</div>
+                </article>
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <div class="sidebar-block__header">לפי שיוך</div>
+              <div class="sidebar-block__body">
+                <article class="mini-task">
+                  <div class="mini-task__meta">
+                    <span class="link-tag link-tag--boy" style="font-size:11px;">בחורים — 2</span>
+                  </div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__meta">
+                    <span class="link-tag link-tag--girl" style="font-size:11px;">בחורות — 2</span>
+                  </div>
+                </article>
+                <article class="mini-task">
+                  <div class="mini-task__meta">
+                    <span class="link-tag link-tag--offer" style="font-size:11px;">הצעות — 3</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

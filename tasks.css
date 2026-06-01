@@ -1,0 +1,534 @@
+/* ===== משתני דף משימות ===== */
+:root {
+  --task-teal: #1a4d7c;
+  --task-teal-light: #2d6a9f;
+  --task-pink: #d45ba5;
+  --task-yellow: #e8b923;
+  --task-green: #4caf50;
+  --task-orange: #e67e22;
+  --task-red: #d32f2f;
+  --task-purple: #8b5fbf;
+  --task-white: #ffffff;
+  --task-muted: #6b7c8f;
+  --task-border: #d0d8e0;
+  --task-radius: 8px;
+  --task-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.tasks-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== כותרת ===== */
+.tasks-hero {
+  background: var(--task-white);
+  border-radius: var(--task-radius);
+  box-shadow: var(--task-shadow);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.tasks-hero__text {
+  flex: 1;
+  min-width: 200px;
+}
+
+.tasks-hero__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--task-teal);
+  margin: 0 0 4px;
+}
+
+.tasks-hero__subtitle {
+  font-size: 14px;
+  color: var(--task-muted);
+  margin: 0;
+}
+
+.tasks-hero__btn {
+  padding: 8px 18px;
+  background: var(--task-yellow);
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.tasks-hero__btn:hover {
+  opacity: 0.88;
+}
+
+/* ===== סטטיסטיקות ===== */
+.tasks-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.tasks-stat {
+  background: var(--task-white);
+  border-radius: var(--task-radius);
+  box-shadow: var(--task-shadow);
+  padding: 14px 16px;
+  text-align: center;
+  border-top: 4px solid;
+}
+
+.tasks-stat--open { border-top-color: var(--task-teal-light); }
+.tasks-stat--urgent { border-top-color: var(--task-red); }
+.tasks-stat--today { border-top-color: var(--task-yellow); }
+.tasks-stat--done { border-top-color: var(--task-green); }
+
+.tasks-stat__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--task-teal);
+  margin-bottom: 6px;
+}
+
+.tasks-stat__value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.tasks-stat--open .tasks-stat__value { color: var(--task-teal-light); }
+.tasks-stat--urgent .tasks-stat__value { color: var(--task-red); }
+.tasks-stat--today .tasks-stat__value { color: var(--task-yellow); }
+.tasks-stat--done .tasks-stat__value { color: var(--task-green); }
+
+.tasks-stat__hint {
+  font-size: 11px;
+  color: var(--task-muted);
+}
+
+.tasks-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== פריסה ראשית ===== */
+.tasks-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+  align-items: start;
+}
+
+/* ===== פילטרים ===== */
+.tasks-filters-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tasks-filters-header {
+  background: var(--task-teal);
+  color: var(--task-white);
+  padding: 8px 16px;
+  border-radius: var(--task-radius);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--task-shadow);
+}
+
+.tasks-filters {
+  background: var(--task-white);
+  border: 1px solid var(--task-border);
+  border-radius: var(--task-radius);
+  box-shadow: var(--task-shadow);
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.filter-group--wide {
+  flex: 1;
+  min-width: 160px;
+}
+
+.filter-group__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--task-muted);
+}
+
+.filter-group select,
+.filter-group input {
+  padding: 6px 10px;
+  border: 1px solid var(--task-border);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--task-teal);
+  border-radius: 6px;
+  background: var(--task-teal);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn--ghost {
+  background: #fff;
+  color: var(--task-teal);
+}
+
+/* ===== טבלה ===== */
+.tasks-table-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tasks-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--task-yellow);
+  color: #1a1a1a;
+  padding: 8px 16px;
+  border-radius: var(--task-radius);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--task-shadow);
+}
+
+.tasks-table-header__count {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.tasks-table-body {
+  background: var(--task-white);
+  border: 1px solid var(--task-border);
+  border-radius: var(--task-radius);
+  box-shadow: var(--task-shadow);
+  overflow-x: auto;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.tasks-table thead th {
+  text-align: right;
+  padding: 10px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--task-muted);
+  background: #f5f7fa;
+  border-bottom: 1px solid var(--task-border);
+  white-space: nowrap;
+}
+
+.tasks-table tbody tr {
+  border-bottom: 1px solid var(--task-border);
+  transition: background 0.12s;
+}
+
+.tasks-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.tasks-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.tasks-table tbody td {
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+.tasks-table__check {
+  width: 36px;
+  text-align: center;
+}
+
+.tasks-table__title {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.tasks-table__desc {
+  font-size: 11px;
+  color: var(--task-muted);
+  line-height: 1.35;
+}
+
+/* ===== תגיות שיוך ===== */
+.link-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.link-tag:hover {
+  opacity: 0.85;
+}
+
+.link-tag--boy {
+  background: #e8f0f8;
+  color: var(--task-teal);
+  border: 1px solid #b8cfe0;
+}
+
+.link-tag--girl {
+  background: #fce8f2;
+  color: var(--task-pink);
+  border: 1px solid #e8b0cc;
+}
+
+.link-tag--offer {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+}
+
+.link-tag__type {
+  font-size: 10px;
+  opacity: 0.75;
+}
+
+/* ===== סטטוס ===== */
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge--new { background: #e3f2fd; color: #1565c0; }
+.status-badge--progress { background: #fff3e0; color: #e65100; }
+.status-badge--waiting { background: #f3e5f5; color: #7b1fa2; }
+.status-badge--done { background: #e8f5e9; color: #2e7d32; }
+.status-badge--cancel { background: #f5f5f5; color: #757575; }
+
+/* ===== זמן לביצוע ===== */
+.due-time {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.due-time__date {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.due-time__hour {
+  font-size: 11px;
+  color: var(--task-muted);
+}
+
+.due-time--overdue .due-time__date { color: var(--task-red); }
+.due-time--today .due-time__date { color: var(--task-orange); }
+.due-time--soon .due-time__date { color: var(--task-teal); }
+
+.due-time__label {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 3px;
+  display: inline-block;
+  width: fit-content;
+}
+
+.due-time--overdue .due-time__label { background: #ffebee; color: var(--task-red); }
+.due-time--today .due-time__label { background: #fff8e1; color: #f57f17; }
+
+/* ===== עדיפות ===== */
+.priority {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.priority__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.priority--high .priority__dot { background: var(--task-red); }
+.priority--high { color: var(--task-red); }
+.priority--medium .priority__dot { background: var(--task-yellow); }
+.priority--medium { color: #b8860b; }
+.priority--low .priority__dot { background: var(--task-green); }
+.priority--low { color: #2e7d32; }
+
+/* ===== אחראי ===== */
+.assignee {
+  font-size: 12px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+/* ===== פעולות ===== */
+.row-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.row-action {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--task-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--task-muted);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.12s;
+}
+
+.row-action:hover {
+  background: #eef3f7;
+  color: var(--task-teal);
+}
+
+/* ===== סרגל צד ===== */
+.tasks-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-block__header {
+  background: var(--task-teal);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: var(--task-radius);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--task-shadow);
+}
+
+.sidebar-block__header--urgent {
+  background: var(--task-red);
+}
+
+.sidebar-block__body {
+  background: var(--task-white);
+  border: 1px solid var(--task-border);
+  border-radius: var(--task-radius);
+  box-shadow: var(--task-shadow);
+  padding: 10px;
+}
+
+.mini-task {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--task-border);
+}
+
+.mini-task:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.mini-task:first-child {
+  padding-top: 0;
+}
+
+.mini-task__title {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+
+.mini-task__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 10px;
+  color: var(--task-muted);
+}
+
+/* ===== רספונסיביות ===== */
+@media (max-width: 960px) {
+  .tasks-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tasks-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tasks-page {
+    padding: 0 12px;
+  }
+
+  .tasks-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .tasks-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+}

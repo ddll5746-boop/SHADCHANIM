@@ -1,0 +1,342 @@
+/* ===== משתני דשבורד ===== */
+:root {
+  --dash-teal: #1a4d7c;
+  --dash-teal-light: #2d6a9f;
+  --dash-teal-num: #4a9a9a;
+  --dash-pink: #d45ba5;
+  --dash-yellow: #e8b923;
+  --dash-green: #4caf50;
+  --dash-blue-stat: #2d6a9f;
+  --dash-bg: #dce3ea;
+  --dash-white: #ffffff;
+  --dash-muted: #6b7c8f;
+  --dash-border: #d0d8e0;
+  --dash-radius: 8px;
+  --dash-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== באנר עליון ===== */
+.dashboard-hero {
+  background: var(--dash-white);
+  border-radius: var(--dash-radius);
+  box-shadow: var(--dash-shadow);
+  padding: 20px 24px;
+  text-align: center;
+}
+
+.dashboard-hero__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dash-teal);
+  margin: 0 0 6px;
+}
+
+.dashboard-hero__subtitle {
+  font-size: 14px;
+  color: var(--dash-muted);
+  margin: 0;
+}
+
+/* ===== כרטיסי סטטיסטיקה ===== */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.stat-card {
+  background: var(--dash-white);
+  border-radius: var(--dash-radius);
+  box-shadow: var(--dash-shadow);
+  padding: 16px;
+  text-align: center;
+  border-top: 4px solid;
+}
+
+.stat-card--boys { border-top-color: var(--dash-blue-stat); }
+.stat-card--girls { border-top-color: var(--dash-pink); }
+.stat-card--tasks { border-top-color: var(--dash-yellow); }
+.stat-card--offers { border-top-color: var(--dash-teal-num); }
+
+.stat-card__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dash-teal);
+  margin-bottom: 8px;
+}
+
+.stat-card__value {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.stat-card--boys .stat-card__value { color: var(--dash-teal-num); }
+.stat-card--girls .stat-card__value { color: var(--dash-teal); }
+.stat-card--tasks .stat-card__value { color: var(--dash-yellow); }
+.stat-card--offers .stat-card__value { color: var(--dash-teal-num); }
+
+.stat-card__hint {
+  font-size: 12px;
+  color: var(--dash-muted);
+}
+
+/* ===== פריסת עמודות ===== */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 16px;
+  align-items: start;
+}
+
+.dashboard-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--dash-teal);
+  color: var(--dash-white);
+  padding: 10px 16px;
+  border-radius: var(--dash-radius);
+  box-shadow: var(--dash-shadow);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.panel-header__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.panel-header__icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.panel-badge {
+  background: var(--dash-green);
+  color: var(--dash-white);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.panel-body {
+  background: var(--dash-white);
+  border: 1px solid var(--dash-border);
+  border-radius: var(--dash-radius);
+  box-shadow: var(--dash-shadow);
+  padding: 12px;
+}
+
+.panel-body--grey {
+  background: #eef1f5;
+  padding: 8px;
+}
+
+/* ===== המלצות ===== */
+.match-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  background: var(--dash-white);
+  border: 1px solid var(--dash-border);
+  border-radius: var(--dash-radius);
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+.match-card:last-child {
+  margin-bottom: 0;
+}
+
+.match-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.match-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  flex-shrink: 0;
+  width: 82px;
+  border-right: 1px solid var(--dash-border);
+  padding-right: 10px;
+}
+
+.match-score__label {
+  font-size: 10px;
+  color: var(--dash-muted);
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.match-score__value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dash-teal-num);
+  line-height: 1;
+}
+
+.match-score__btn {
+  margin-top: 2px;
+  padding: 3px 8px;
+  background: var(--dash-teal);
+  color: var(--dash-white);
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.match-score__btn:hover {
+  opacity: 0.88;
+}
+
+.match-details__line {
+  font-size: 12px;
+  margin-bottom: 2px;
+  line-height: 1.35;
+}
+
+.match-details__line strong {
+  font-weight: 700;
+}
+
+.match-details__line--boy strong { color: var(--dash-teal-light); }
+.match-details__line--girl strong { color: var(--dash-pink); }
+
+.match-details__desc {
+  font-size: 11px;
+  color: var(--dash-muted);
+  line-height: 1.4;
+  margin: 4px 0 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ===== עדכונים ===== */
+.update-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--dash-border);
+}
+
+.update-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.update-item:first-child {
+  padding-top: 0;
+}
+
+.update-item__time {
+  font-size: 11px;
+  color: var(--dash-muted);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.update-item__tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--dash-white);
+  padding: 2px 8px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+}
+
+.update-item__tag--yellow { background: var(--dash-yellow); color: #333; }
+.update-item__tag--purple { background: #8b5fbf; }
+.update-item__tag--grey { background: #9e9e9e; }
+
+.update-item__title {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.update-item__text {
+  font-size: 12px;
+  color: var(--dash-muted);
+  line-height: 1.45;
+}
+
+/* ===== רספונסיביות ===== */
+@media (max-width: 960px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 0 12px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .match-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .match-score {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-right: none;
+    border-top: 1px solid var(--dash-border);
+    padding-right: 0;
+    padding-top: 8px;
+  }
+
+  .update-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>דשבורד — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="dashboard">
+
+        <section class="dashboard-hero">
+          <h2 class="dashboard-hero__title">מרכז בקרה שדכנים</h2>
+          <p class="dashboard-hero__subtitle">סקירה כללית ופעילות ומשימות להיום</p>
+        </section>
+
+        <section class="dashboard-stats">
+          <article class="stat-card stat-card--boys">
+            <div class="stat-card__label">מאגר בנים</div>
+            <div class="stat-card__value">142</div>
+            <div class="stat-card__hint">בחורים רשומים במשרד</div>
+          </article>
+          <article class="stat-card stat-card--girls">
+            <div class="stat-card__label">מאגר בנות</div>
+            <div class="stat-card__value">165</div>
+            <div class="stat-card__hint">בחורות רשומות במשרד</div>
+          </article>
+          <article class="stat-card stat-card--tasks">
+            <div class="stat-card__label">משימות פתוחות</div>
+            <div class="stat-card__value">7</div>
+            <div class="stat-card__hint">3 לטיפול דחוף היום</div>
+          </article>
+          <article class="stat-card stat-card--offers">
+            <div class="stat-card__label">הצעות פעילות</div>
+            <div class="stat-card__value">12</div>
+            <div class="stat-card__hint">בשלבים שונים של בירור / פגישות</div>
+          </article>
+        </section>
+
+        <div class="dashboard-grid">
+
+          <section class="dashboard-panel dashboard-panel--recs">
+            <div class="panel-header">
+              <h3 class="panel-header__title">
+                <span class="panel-header__icon" aria-hidden="true">💡</span>
+                המלצות להצעות שחושבו בלילה על ידי המערכת
+              </h3>
+              <span class="panel-badge">אוטומטי</span>
+            </div>
+            <div class="panel-body panel-body--grey">
+
+              <article class="match-card">
+                <div class="match-details">
+                  <p class="match-details__line match-details__line--boy">
+                    <strong>הבחור:</strong> ראובן כהן, 20.5, ישיבת פוניבז'
+                  </p>
+                  <p class="match-details__line match-details__line--girl">
+                    <strong>הבחורה:</strong> שרה לוי, 19.5, סמינר בית מלכה
+                  </p>
+                  <p class="match-details__desc">
+                    התאמה גבוהה ברקע משפחתי, מגזר וגיל. שני הצדדים מבני ברק, חסידי סאנץ, עם העדפה ללימוד ועבודה.
+                  </p>
+                </div>
+                <div class="match-score">
+                  <span class="match-score__label">ציון התאמה</span>
+                  <span class="match-score__value">94%</span>
+                  <button type="button" class="match-score__btn">פתח הצעה</button>
+                </div>
+              </article>
+
+              <article class="match-card">
+                <div class="match-details">
+                  <p class="match-details__line match-details__line--boy">
+                    <strong>הבחור:</strong> יוסף גולד, 21, ישיבת מיר
+                  </p>
+                  <p class="match-details__line match-details__line--girl">
+                    <strong>הבחורה:</strong> רבקה שפירא, 20, סמינר ויזניץ
+                  </p>
+                  <p class="match-details__desc">
+                    התאמה טובה בגיל, מוצא ומגזר. משפחות מוכרות, פרמטרים כלכליים דומים.
+                  </p>
+                </div>
+                <div class="match-score">
+                  <span class="match-score__label">ציון התאמה</span>
+                  <span class="match-score__value">89%</span>
+                  <button type="button" class="match-score__btn">פתח הצעה</button>
+                </div>
+              </article>
+
+              <article class="match-card">
+                <div class="match-details">
+                  <p class="match-details__line match-details__line--boy">
+                    <strong>הבחור:</strong> דוד פרידמן, 22, ישיבת חברון
+                  </p>
+                  <p class="match-details__line match-details__line--girl">
+                    <strong>הבחורה:</strong> מירים כהן, 21, סמינר חסידית
+                  </p>
+                  <p class="match-details__desc">
+                    התאמה בגובה, עיסוק עתידי וציפיות משפחתיות. מומלץ לבדיקה נוספת.
+                  </p>
+                </div>
+                <div class="match-score">
+                  <span class="match-score__label">ציון התאמה</span>
+                  <span class="match-score__value">85%</span>
+                  <button type="button" class="match-score__btn">פתח הצעה</button>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="dashboard-panel dashboard-panel--updates">
+            <div class="panel-header">
+              <h3 class="panel-header__title">
+                <span class="panel-header__icon" aria-hidden="true">💬</span>
+                עדכונים בלוח התקשורת
+              </h3>
+            </div>
+            <div class="panel-body">
+
+              <article class="update-item">
+                <time class="update-item__time">לפני 5 דק'</time>
+                <div class="update-item__content">
+                  <span class="update-item__tag update-item__tag--yellow">צ'אט שדכנים שותפים</span>
+                  <div class="update-item__title">הרב כהן</div>
+                  <p class="update-item__text">שלח הודעה חדשה בקבוצת השדכנים — "יש בחור מעולה מפוניבז'..."</p>
+                </div>
+              </article>
+
+              <article class="update-item">
+                <time class="update-item__time">לפני שעה</time>
+                <div class="update-item__content">
+                  <span class="update-item__tag update-item__tag--purple">אשכול חדש בפורום שדכנים</span>
+                  <div class="update-item__title">גב' לוי</div>
+                  <p class="update-item__text">פתחה דיון על עדכון פרמטרים לבחורות מגזר ספרדי...</p>
+                </div>
+              </article>
+
+              <article class="update-item">
+                <time class="update-item__time">אתמול</time>
+                <div class="update-item__content">
+                  <span class="update-item__tag update-item__tag--grey">מערכת</span>
+                  <div class="update-item__title">עדכון אוטומטי</div>
+                  <p class="update-item__text">3 הצעות חדשות נוצרו על בסיס ניתוח לילה — ממתינות לבדיקה.</p>
+                </div>
+              </article>
+
+              <article class="update-item">
+                <time class="update-item__time">אתמול</time>
+                <div class="update-item__content">
+                  <span class="update-item__tag update-item__tag--yellow">צ'אט שדכנים שותפים</span>
+                  <div class="update-item__title">שדכן אברהם</div>
+                  <p class="update-item__text">ביקש בירורים על משפחת לוי — בחורה מומלצת.</p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>עזרה והדרכה — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="help.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="help-page">
+
+        <section class="help-hero">
+          <h1 class="help-hero__title">עזרה והדרכה</h1>
+          <p class="help-hero__subtitle">מדריכים, שאלות נפוצות ותמיכה לשימוש במערכת</p>
+          <input type="search" class="help-search" placeholder="חפש במדריכים ובשאלות..." aria-label="חיפוש בעזרה" />
+        </section>
+
+        <div class="help-grid">
+
+          <aside class="help-nav-wrap">
+            <div class="help-nav-header">נושאים</div>
+            <nav class="help-nav" aria-label="נושאי עזרה">
+              <a href="#start" class="help-nav__link help-nav__link--active">התחלת עבודה</a>
+              <a href="#profiles" class="help-nav__link">כרטיסי בחור/בחורה</a>
+              <a href="#offers" class="help-nav__link">הצעות ושידוכים</a>
+              <a href="#tasks" class="help-nav__link">משימות</a>
+              <a href="#communication" class="help-nav__link">תקשורת</a>
+              <a href="#faq" class="help-nav__link">שאלות נפוצות</a>
+              <a href="#contact" class="help-nav__link">יצירת קשר</a>
+            </nav>
+          </aside>
+
+          <div class="help-content">
+
+            <section class="help-section" id="start">
+              <div class="help-section__header">התחלת עבודה</div>
+              <div class="help-section__body">
+                <div class="help-cards">
+                  <div class="help-card">
+                    <div class="help-card__icon">📊</div>
+                    <div class="help-card__title">דשבורד</div>
+                    <div class="help-card__desc">סקירה יומית, המלצות מערכת ועדכונים</div>
+                  </div>
+                  <div class="help-card">
+                    <div class="help-card__icon">👤</div>
+                    <div class="help-card__title">הוספת פרופיל</div>
+                    <div class="help-card__desc">בחור/בחורה חדש דרך כפתור + בהידר</div>
+                  </div>
+                  <div class="help-card">
+                    <div class="help-card__icon">💚</div>
+                    <div class="help-card__title">יצירת הצעה</div>
+                    <div class="help-card__desc">שידוך ידני או מהמלצת מערכת</div>
+                  </div>
+                </div>
+                <ol class="help-steps">
+                  <li>היכנס לדשבורד לסקירה כללית של הפעילות.</li>
+                  <li>הוסף בחור/בחורה חדש או עדכן פרופיל קיים.</li>
+                  <li>צור הצעה — ידנית או מהמלצות המערכת.</li>
+                  <li>עקוב אחר משימות, בירורים ופגישות.</li>
+                  <li>השתמש בתקשורת — פורום, צ'אט והודעות מערכת.</li>
+                </ol>
+              </div>
+            </section>
+
+            <section class="help-section" id="profiles">
+              <div class="help-section__header">כרטיסי בחור / בחורה</div>
+              <div class="help-section__body">
+                <p style="font-size:13px;color:#6b7c8f;line-height:1.55;margin-bottom:12px;">
+                  כרטיס מלא כולל: פרטים אישיים, משפחה, תקשורת, בירורים, פרמטרים כלכליים וציפיות.
+                  ניתן לייצא PDF, להעתיק ולנהל משימות והצעות מהסרגל הצדדי.
+                </p>
+                <details class="faq-item">
+                  <summary>איך מוסיפים בחור חדש?</summary>
+                  <p class="faq-item__answer">לחץ על + ליד "בנים" בהידר, או "בחור חדש" בדף מאגר בנים. מלא את השדות ושמור.</p>
+                </details>
+                <details class="faq-item">
+                  <summary>מה ההבדל בין מאגר לכרטיס?</summary>
+                  <p class="faq-item__answer">המאגר (boys.html / girls.html) מציג טבלה מסכמת. לחיצה על שם פותחת את הכרטיס המלא.</p>
+                </details>
+              </div>
+            </section>
+
+            <section class="help-section" id="offers">
+              <div class="help-section__header">הצעות ושידוכים</div>
+              <div class="help-section__body">
+                <details class="faq-item">
+                  <summary>מהן המלצות המערכת?</summary>
+                  <p class="faq-item__answer">המערכת מנתחת פרופילים בלילה ומציעה התאמות עם ציון התאמה. ניתן לפתוח הצעה ישירות מהדשבורד.</p>
+                </details>
+                <details class="faq-item">
+                  <summary>מה הסטטוסים של הצעה?</summary>
+                  <p class="faq-item__answer">חדשה → בבירורים → אושרה בצד אחד → אושרה בשני הצדדים → פגישה → נסגרה / בוטלה.</p>
+                </details>
+              </div>
+            </section>
+
+            <section class="help-section" id="tasks">
+              <div class="help-section__header">משימות</div>
+              <div class="help-section__body">
+                <details class="faq-item">
+                  <summary>איך משייכים משימה לפרופיל?</summary>
+                  <p class="faq-item__answer">בעת יצירת משימה בחר שיוך: בחור, בחורה או הצעה. המשימה תופיע גם בכרטיס הרלוונטי.</p>
+                </details>
+                <details class="faq-item">
+                  <summary>מה עושים עם משימות באיחור?</summary>
+                  <p class="faq-item__answer">משימות באיחור מסומנות באדום. תקבל גם הודעת מערכת. עדכן סטטוס או דחה את המועד.</p>
+                </details>
+              </div>
+            </section>
+
+            <section class="help-section" id="communication">
+              <div class="help-section__header">תקשורת</div>
+              <div class="help-section__body">
+                <p style="font-size:13px;color:#6b7c8f;line-height:1.55;">
+                  <strong>פורום</strong> — דיונים, טיפים והלכה.<br />
+                  <strong>צ'אט</strong> — התייעצות מהירה בין שדכנים.<br />
+                  <strong>הודעות מערכת</strong> — עדכונים, תזכורות והתראות אוטומטיות.
+                </p>
+              </div>
+            </section>
+
+            <section class="help-section" id="faq">
+              <div class="help-section__header">שאלות נפוצות</div>
+              <div class="help-section__body">
+                <details class="faq-item">
+                  <summary>האם המידע מאובטח?</summary>
+                  <p class="faq-item__answer">המערכת מיועדת לשדכנים מורשים בלבד. המידע מוצפן ונגיש רק למשתמשים רשומים.</p>
+                </details>
+                <details class="faq-item">
+                  <summary>איך מעבירים פרופיל לארכיון?</summary>
+                  <p class="faq-item__answer">מכרטיס הפרופיל או מדף הארכיון — "העבר לארכיון". ניתן לשחזר בכל עת.</p>
+                </details>
+                <details class="faq-item">
+                  <summary>מי לפנות לתמיכה טכנית?</summary>
+                  <p class="faq-item__answer">ראה פרטי יצירת קשר למטה, או שלח הודעה בפורום תחת "תמיכה".</p>
+                </details>
+              </div>
+            </section>
+
+            <section class="help-section" id="contact">
+              <div class="help-section__header">יצירת קשר</div>
+              <div class="help-section__body">
+                <div class="help-contact">
+                  <div class="help-contact__item"><strong>טלפון:</strong> 03-1234567</div>
+                  <div class="help-contact__item"><strong>אימייל:</strong> support@deltasystems.co.il</div>
+                  <div class="help-contact__item"><strong>שעות:</strong> א'–ה' 09:00–18:00</div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

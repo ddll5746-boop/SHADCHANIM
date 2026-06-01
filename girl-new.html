@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>בחורה חדשה — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="girl-profile.css" />
+  <link rel="stylesheet" href="profile-form.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <form class="page page--form page--form-girl" action="#" method="post">
+        <div class="content">
+
+          <div class="form-topbar">
+            <h1 class="form-topbar__title">בחורה חדשה — מילוי כרטיס</h1>
+            <div class="form-topbar__actions">
+              <button type="submit" class="form-btn form-btn--save">שמור</button>
+              <button type="button" class="form-btn form-btn--draft">שמור כטיוטה</button>
+              <a href="girls.html" class="form-btn form-btn--cancel">ביטול</a>
+            </div>
+          </div>
+
+          <section class="card card--personal">
+            <div class="card__header card__header--medium">פרטים אישיים</div>
+            <div class="card__body">
+              <div class="subsection">
+                <h3 class="subsection__title">שם ופרטים בסיסיים</h3>
+                <div class="field-grid field-grid--6">
+                  <label class="form-field"><span class="form-field__label form-field__label--req">שם פרטי</span><input type="text" name="first_name" required /></label>
+                  <label class="form-field"><span class="form-field__label">כינוי</span><input type="text" name="nickname" /></label>
+                  <label class="form-field"><span class="form-field__label form-field__label--req">שם משפחה</span><input type="text" name="last_name" required /></label>
+                  <label class="form-field"><span class="form-field__label">גיל</span><input type="text" name="age" placeholder="19.5" /></label>
+                  <label class="form-field"><span class="form-field__label">תאריך לידה</span><input type="date" name="birth_date" /></label>
+                  <label class="form-field"><span class="form-field__label">גובה (ס"מ)</span><input type="number" name="height" min="140" max="200" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">מגורים וקהילה</h3>
+                <div class="field-grid field-grid--6">
+                  <label class="form-field"><span class="form-field__label">מדינה</span><input type="text" name="country" value="ישראל" /></label>
+                  <label class="form-field"><span class="form-field__label form-field__label--req">עיר</span><input type="text" name="city" required /></label>
+                  <label class="form-field"><span class="form-field__label">שכונה</span><input type="text" name="neighborhood" /></label>
+                  <label class="form-field"><span class="form-field__label">פרטים נוספים</span><input type="text" name="community_extra" placeholder="חסידית, ליטאית..." /></label>
+                  <label class="form-field"><span class="form-field__label">מגזר</span>
+                    <select name="sector"><option value="">בחר</option><option>חסידי</option><option>ליטאי</option><option>ספרדי</option><option>חב"ד</option></select>
+                  </label>
+                  <label class="form-field"><span class="form-field__label">קהילה</span><input type="text" name="community" placeholder="סאנץ, גור..." /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">מצב אישי ולימודים</h3>
+                <div class="field-grid field-grid--6">
+                  <label class="form-field"><span class="form-field__label">מצב</span>
+                    <select name="status"><option>רווקה</option><option>גרושה</option></select>
+                  </label>
+                  <label class="form-field"><span class="form-field__label">סמינר</span><input type="text" name="seminar" placeholder="בית מלכה" /></label>
+                  <label class="form-field"><span class="form-field__label">כיתה / שנה</span><input type="text" name="class_year" placeholder="שנה ב'" /></label>
+                  <label class="form-field"><span class="form-field__label">מגמה</span><input type="text" name="track" placeholder="הוראה" /></label>
+                  <label class="form-field"><span class="form-field__label">עיסוק נוכחי</span><input type="text" name="occupation_current" placeholder="לומדת" /></label>
+                  <label class="form-field"><span class="form-field__label">עיסוק עתידי</span><input type="text" name="occupation_future" placeholder="מורה" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">תיאור כללי</h3>
+                <label class="form-field form-field--full"><span class="form-field__label">תיאור</span><textarea name="description" placeholder="מידות, אופי, רקע לימודי..."></textarea></label>
+              </div>
+            </div>
+          </section>
+
+          <section class="card card--family">
+            <div class="card__header card__header--purple-dark">משפחה</div>
+            <div class="card__body">
+              <div class="subsection">
+                <h3 class="subsection__title">מיקום במשפחה</h3>
+                <div class="field-grid field-grid--3">
+                  <label class="form-field"><span class="form-field__label">מספר במשפחה</span><input type="text" name="family_position" placeholder="3 מתוך 8" /></label>
+                  <label class="form-field"><span class="form-field__label">נשואים</span><input type="number" name="married_siblings" min="0" /></label>
+                  <label class="form-field"><span class="form-field__label">סה"כ ילדים</span><input type="number" name="total_siblings" min="1" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">אב</h3>
+                <div class="field-grid field-grid--6">
+                  <label class="form-field"><span class="form-field__label">שם</span><input type="text" name="father_name" /></label>
+                  <label class="form-field"><span class="form-field__label">עיסוק</span><input type="text" name="father_occupation" /></label>
+                  <label class="form-field"><span class="form-field__label">מוצא</span><input type="text" name="father_origin" /></label>
+                  <label class="form-field"><span class="form-field__label">פרטים נוספים</span><input type="text" name="father_extra" /></label>
+                  <label class="form-field form-field--span2"><span class="form-field__label">סבים</span><input type="text" name="father_grandparents" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">אם</h3>
+                <div class="field-grid field-grid--6">
+                  <label class="form-field"><span class="form-field__label">שם</span><input type="text" name="mother_name" /></label>
+                  <label class="form-field"><span class="form-field__label">עיסוק</span><input type="text" name="mother_occupation" /></label>
+                  <label class="form-field"><span class="form-field__label">מוצא</span><input type="text" name="mother_origin" /></label>
+                  <label class="form-field"><span class="form-field__label">פרטים נוספים</span><input type="text" name="mother_extra" /></label>
+                  <label class="form-field form-field--span2"><span class="form-field__label">סבים</span><input type="text" name="mother_grandparents" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">אחים</h3>
+                <label class="form-field form-field--full"><span class="form-field__label">פרטי אחים</span><textarea name="siblings" placeholder="שם — עיסוק / מקום לימוד..."></textarea></label>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">מחותנים</h3>
+                <label class="form-field form-field--full"><span class="form-field__label">רשימת מחותנים</span><textarea name="in_laws" placeholder="משפחת X — עיר" rows="3"></textarea></label>
+              </div>
+            </div>
+          </section>
+
+          <section class="card card--communication">
+            <div class="card__header card__header--purple-medium">תקשורת ובירורים</div>
+            <div class="card__body">
+              <div class="subsection">
+                <h3 class="subsection__title">איש קשר</h3>
+                <div class="field-grid field-grid--5">
+                  <label class="form-field"><span class="form-field__label">תפקיד</span>
+                    <select name="contact_role"><option>אם</option><option>אב</option><option>הבחורה</option><option>אחר</option></select>
+                  </label>
+                  <label class="form-field"><span class="form-field__label form-field__label--req">שם</span><input type="text" name="contact_name" required /></label>
+                  <label class="form-field"><span class="form-field__label form-field__label--req">טלפון</span><input type="tel" name="contact_phone" required /></label>
+                  <label class="form-field"><span class="form-field__label">אימייל</span><input type="email" name="contact_email" /></label>
+                  <label class="form-field"><span class="form-field__label">הערה</span><input type="text" name="contact_note" placeholder="שעות התקשרות..." /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">טלפונים נוספים</h3>
+                <div class="field-grid field-grid--3">
+                  <label class="form-field"><span class="form-field__label">בית</span><input type="tel" name="phone_home" /></label>
+                  <label class="form-field"><span class="form-field__label">אבא</span><input type="tel" name="phone_father" /></label>
+                  <label class="form-field"><span class="form-field__label">בסמינר</span><input type="tel" name="phone_seminar" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">בירורים אצל</h3>
+                <div class="form-ref-block">
+                  <div class="field-grid field-grid--4">
+                    <label class="form-field"><span class="form-field__label">תפקיד</span><input type="text" placeholder="מחנכת, חברה..." /></label>
+                    <label class="form-field"><span class="form-field__label">שם</span><input type="text" /></label>
+                    <label class="form-field"><span class="form-field__label">טלפון</span><input type="tel" /></label>
+                    <label class="form-field"><span class="form-field__label">הערה</span><input type="text" /></label>
+                  </div>
+                </div>
+                <button type="button" class="form-add-btn">+ הוסף בירור</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="card card--additional">
+            <div class="card__header card__header--light">פרטים נוספים</div>
+            <div class="card__body">
+              <div class="subsection">
+                <h3 class="subsection__title">מגמה כלכלית</h3>
+                <div class="financial-row">
+                  <label class="form-field"><span class="form-field__label">הורים של הבחורה נותנים (₪)</span><input type="number" name="finance_give" min="0" step="1000" /></label>
+                  <label class="form-field"><span class="form-field__label">מצפים מהצד של החתן (₪)</span><input type="number" name="finance_expect" min="0" step="1000" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">פרמטרים נוספים</h3>
+                <div class="field-grid field-grid--3">
+                  <label class="form-field"><span class="form-field__label">בת כהן</span>
+                    <select name="bat_cohen"><option value="">—</option><option>כן</option><option>לא</option></select>
+                  </label>
+                  <label class="form-field"><span class="form-field__label">כיסוי ראש</span><input type="text" name="head_covering" placeholder="פאה" /></label>
+                  <label class="form-field"><span class="form-field__label">פרמטר נוסף</span><input type="text" name="param_extra" /></label>
+                </div>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">מסמכים ותמונות</h3>
+                <div class="form-upload">
+                  <button type="button" class="form-upload__btn">📎 העלה מסמך</button>
+                  <button type="button" class="form-upload__btn">🖼 העלה תמונה</button>
+                </div>
+                <p class="form-hint">ניתן להעלות לאחר השמירה הראשונה</p>
+              </div>
+              <hr class="divider" />
+              <div class="subsection">
+                <h3 class="subsection__title">ציפיות לגבי החתן</h3>
+                <label class="form-field form-field--full"><span class="form-field__label">תיאור</span><textarea name="expectations" placeholder="גיל, מגזר, עיסוק, מידות..."></textarea></label>
+              </div>
+            </div>
+          </section>
+
+          <div class="form-topbar">
+            <span class="form-hint">שדות המסומנים ב-* הם חובה</span>
+            <div class="form-topbar__actions">
+              <button type="submit" class="form-btn form-btn--save">שמור</button>
+              <a href="girls.html" class="form-btn form-btn--cancel">ביטול</a>
+            </div>
+          </div>
+
+        </div>
+      </form>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

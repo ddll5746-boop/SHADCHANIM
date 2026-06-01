@@ -1,0 +1,206 @@
+/* ===== דפי מילוי כרטיס ===== */
+.page--form {
+  grid-template-columns: 1fr;
+  grid-template-areas: "content";
+  max-width: 960px;
+}
+
+.form-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--white, #fff);
+  border-radius: var(--radius, 8px);
+  box-shadow: var(--shadow, 0 1px 4px rgba(0,0,0,.08));
+  padding: 14px 20px;
+  margin-bottom: 12px;
+}
+
+.form-topbar__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--blue-dark, #1a4d7c);
+  margin: 0;
+}
+
+.page--form-girl .form-topbar__title {
+  color: var(--pink, #d45ba5);
+}
+
+.form-topbar__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.form-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #1a1a1a;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.form-btn:hover { opacity: 0.88; }
+
+.form-btn--save {
+  background: var(--blue-dark, #1a4d7c);
+  color: #fff;
+}
+
+.page--form-girl .form-btn--save {
+  background: var(--pink, #d45ba5);
+}
+
+.form-btn--draft {
+  background: var(--yellow, #e8b923);
+  color: #1a1a1a;
+}
+
+.form-btn--cancel {
+  background: #fff;
+  color: #1a1a1a;
+}
+
+/* ===== שדות טופס ===== */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field--span2 { grid-column: span 2; }
+.form-field--span3 { grid-column: span 3; }
+.form-field--full { grid-column: 1 / -1; }
+
+.form-field__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted, #6b7c8f);
+}
+
+.form-field__label--req::after {
+  content: " *";
+  color: #d32f2f;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--border-light, #d0d8e0);
+  border-radius: var(--radius-sm, 5px);
+  font-family: inherit;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--blue-medium, #2d6a9f);
+  box-shadow: 0 0 0 2px rgba(45, 106, 159, 0.15);
+}
+
+.page--form-girl .form-field input:focus,
+.page--form-girl .form-field select:focus,
+.page--form-girl .form-field textarea:focus {
+  border-color: var(--pink, #d45ba5);
+  box-shadow: 0 0 0 2px rgba(212, 91, 165, 0.15);
+}
+
+.form-field textarea {
+  min-height: 80px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-field--inline-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.form-hint {
+  font-size: 11px;
+  color: var(--text-muted, #6b7c8f);
+  margin-top: 2px;
+}
+
+.form-ref-block {
+  border: 1px dashed var(--border-light, #d0d8e0);
+  border-radius: var(--radius-sm, 5px);
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.form-ref-block:last-child { margin-bottom: 0; }
+
+.form-ref-block__title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted, #6b7c8f);
+  margin-bottom: 8px;
+}
+
+.form-add-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #f5f7fa;
+  border: 1px dashed var(--border-light, #d0d8e0);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--blue-medium, #2d6a9f);
+  cursor: pointer;
+}
+
+.page--form-girl .form-add-btn {
+  color: var(--pink, #d45ba5);
+}
+
+.form-upload {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form-upload__btn {
+  padding: 10px 16px;
+  border: 1px dashed var(--border-light, #d0d8e0);
+  border-radius: 6px;
+  background: #f8fafc;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted, #6b7c8f);
+  cursor: pointer;
+}
+
+.form-upload__btn:hover {
+  background: #eef3f7;
+}
+
+@media (max-width: 768px) {
+  .page--form { padding: 12px; }
+  .field-grid--6,
+  .field-grid--5,
+  .field-grid--3 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .form-field--span2,
+  .form-field--span3,
+  .form-field--full {
+    grid-column: 1 / -1;
+  }
+}

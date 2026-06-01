@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>בנים — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="registry.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="registry-page registry-page--boys">
+
+        <section class="registry-hero">
+          <div class="registry-hero__text">
+            <h1 class="registry-hero__title">מאגר בנים</h1>
+            <p class="registry-hero__subtitle">רשימת בחורים רשומים — חיפוש, סינון ומעבר לכרטיס אישי</p>
+          </div>
+          <a href="boy-new.html" class="registry-hero__btn">+ בחור חדש</a>
+        </section>
+
+        <section class="registry-stats">
+          <article class="registry-stat">
+            <div class="registry-stat__label">סה"כ רשומים</div>
+            <div class="registry-stat__value">142</div>
+            <div class="registry-stat__hint">במאגר הפעיל</div>
+          </article>
+          <article class="registry-stat">
+            <div class="registry-stat__label">בהצעות פעילות</div>
+            <div class="registry-stat__value">28</div>
+            <div class="registry-stat__hint">לפחות הצעה אחת</div>
+          </article>
+          <article class="registry-stat">
+            <div class="registry-stat__label">חדשים החודש</div>
+            <div class="registry-stat__value">6</div>
+            <div class="registry-stat__hint">נוספו לאחרונה</div>
+          </article>
+          <article class="registry-stat">
+            <div class="registry-stat__label">ממתינים לעדכון</div>
+            <div class="registry-stat__value">9</div>
+            <div class="registry-stat__hint">ללא עדכון 30+ יום</div>
+          </article>
+        </section>
+
+        <div class="registry-filters-wrap">
+          <div class="registry-filters-header">סינון וחיפוש</div>
+          <div class="registry-filters">
+            <div class="filter-group filter-group--wide">
+              <label class="filter-group__label" for="boys-search">חיפוש</label>
+              <input type="search" id="boys-search" placeholder="שם, עיר, ישיבה..." />
+            </div>
+            <div class="filter-group">
+              <label class="filter-group__label" for="boys-city">עיר</label>
+              <select id="boys-city">
+                <option value="">הכל</option>
+                <option>בני ברק</option>
+                <option>ירושלים</option>
+                <option>מודיעין עילית</option>
+                <option>בית שמש</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label class="filter-group__label" for="boys-sector">מגזר</label>
+              <select id="boys-sector">
+                <option value="">הכל</option>
+                <option>חסידי</option>
+                <option>ליטאי</option>
+                <option>ספרדי</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label class="filter-group__label" for="boys-age">גיל</label>
+              <select id="boys-age">
+                <option value="">הכל</option>
+                <option>18–20</option>
+                <option>20–22</option>
+                <option>22+</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label class="filter-group__label" for="boys-status">סטטוס</label>
+              <select id="boys-status">
+                <option value="">הכל</option>
+                <option>פעיל</option>
+                <option>בהצעה</option>
+                <option>חדש</option>
+                <option>מוקפא</option>
+              </select>
+            </div>
+            <button type="button" class="filter-btn">סנן</button>
+            <button type="button" class="filter-btn filter-btn--ghost">נקה</button>
+          </div>
+        </div>
+
+        <div class="registry-table-wrap">
+          <div class="registry-table-header">
+            <span>רשימת בנים</span>
+            <span class="registry-table-header__count">142 רשומים · מציג 8</span>
+          </div>
+          <div class="registry-table-body">
+            <table class="registry-table">
+              <thead>
+                <tr>
+                  <th>שם</th>
+                  <th>גיל</th>
+                  <th>מגורים</th>
+                  <th>מגזר</th>
+                  <th>ישיבה</th>
+                  <th>גובה</th>
+                  <th>סטטוס</th>
+                  <th>הצעות</th>
+                  <th>משימות</th>
+                  <th>עודכן</th>
+                  <th>פעולות</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <a href="boy-profile.html" class="name-link">ראובן כהן</a>
+                    <span class="name-cell__sub">כהן · רווק</span>
+                  </td>
+                  <td>20.5</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">בני ברק</span>
+                      <span class="cell-muted">שיכון ה'</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">סאנץ</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">פוניבז'</span>
+                      <span class="cell-muted">שיעור ג'</span>
+                    </div>
+                  </td>
+                  <td>172</td>
+                  <td><span class="tag tag--status-offer">בהצעה</span></td>
+                  <td><span class="count-pill count-pill--offers">2</span></td>
+                  <td><span class="count-pill count-pill--tasks">1</span></td>
+                  <td class="cell-muted">היום</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="boy-profile.html" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">יוסף גולד</a>
+                    <span class="name-cell__sub">לוי · רווק</span>
+                  </td>
+                  <td>21</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">ירושלים</span>
+                      <span class="cell-muted">גאולה</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">ליטאי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">מיר</span>
+                      <span class="cell-muted">שיעור ב'</span>
+                    </div>
+                  </td>
+                  <td>178</td>
+                  <td><span class="tag tag--status-offer">בהצעה</span></td>
+                  <td><span class="count-pill count-pill--offers">1</span></td>
+                  <td><span class="count-pill count-pill--tasks">1</span></td>
+                  <td class="cell-muted">30/05/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">דוד פרידמן</a>
+                    <span class="name-cell__sub">ישראל · רווק</span>
+                  </td>
+                  <td>22</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">בני ברק</span>
+                      <span class="cell-muted">זכרון מאיר</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">חסידי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">חברון</span>
+                      <span class="cell-muted">שיעור א'</span>
+                    </div>
+                  </td>
+                  <td>175</td>
+                  <td><span class="tag tag--status-offer">בהצעה</span></td>
+                  <td><span class="count-pill count-pill--offers">2</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">28/05/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">אהרון לוי</a>
+                    <span class="name-cell__sub">לוי · רווק</span>
+                  </td>
+                  <td>23</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">מודיעין עילית</span>
+                      <span class="cell-muted">—</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">חסידי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">אוהל תורה</span>
+                      <span class="cell-muted">שיעור א'</span>
+                    </div>
+                  </td>
+                  <td>170</td>
+                  <td><span class="tag tag--status-new">חדש</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">01/06/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">משה שטיין</a>
+                    <span class="name-cell__sub">כהן · רווק</span>
+                  </td>
+                  <td>24</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">בית שמש</span>
+                      <span class="cell-muted">רמה ד'</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">ספרדי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">כולל אור החיים</span>
+                      <span class="cell-muted">—</span>
+                    </div>
+                  </td>
+                  <td>168</td>
+                  <td><span class="tag tag--status-active">פעיל</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">20/05/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">יעקב כהן</a>
+                    <span class="name-cell__sub">כהן · רווק</span>
+                  </td>
+                  <td>21</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">בני ברק</span>
+                      <span class="cell-muted">פארק החרדי</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">ליטאי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">פוניבז'</span>
+                      <span class="cell-muted">שיעור ב'</span>
+                    </div>
+                  </td>
+                  <td>174</td>
+                  <td><span class="tag tag--status-hold">מוקפא</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">10/04/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">שמואל ברק</a>
+                    <span class="name-cell__sub">ישראל · רווק</span>
+                  </td>
+                  <td>20</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">ירושלים</span>
+                      <span class="cell-muted">מאה שערים</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">חסידי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">תולדות אהרון</span>
+                      <span class="cell-muted">שיעור ג'</span>
+                    </div>
+                  </td>
+                  <td>176</td>
+                  <td><span class="tag tag--status-active">פעיל</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">15/05/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a href="#" class="name-link">חיים אברהם</a>
+                    <span class="name-cell__sub">לוי · רווק</span>
+                  </td>
+                  <td>19.5</td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">אלעד</span>
+                      <span class="cell-muted">—</span>
+                    </div>
+                  </td>
+                  <td><span class="tag tag--sector">ספרדי</span></td>
+                  <td>
+                    <div class="cell-stack">
+                      <span class="cell-stack__main">כולל בני ברק</span>
+                      <span class="cell-muted">—</span>
+                    </div>
+                  </td>
+                  <td>171</td>
+                  <td><span class="tag tag--status-new">חדש</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td><span class="count-pill count-pill--zero">0</span></td>
+                  <td class="cell-muted">29/05/2026</td>
+                  <td>
+                    <div class="row-actions">
+                      <a href="#" class="row-action" title="כרטיס">↗</a>
+                      <button type="button" class="row-action" title="עריכה">✎</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

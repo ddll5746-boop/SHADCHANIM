@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>תקשורת — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="communication.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="comm-page">
+
+        <section class="comm-hero">
+          <h1 class="comm-hero__title">מרכז תקשורת</h1>
+          <p class="comm-hero__subtitle">פורום שדכנים, צ'אט אישי מול שדכנים בודדים, והודעות מערכת</p>
+        </section>
+
+        <input type="radio" name="comm-tab" id="tab-forum" checked hidden />
+        <input type="radio" name="comm-tab" id="tab-chat" hidden />
+        <input type="radio" name="comm-tab" id="tab-system" hidden />
+
+        <nav class="comm-tabs" aria-label="סוג תקשורת">
+          <label class="comm-tabs__label" for="tab-forum">📋 פורום</label>
+          <label class="comm-tabs__label" for="tab-chat">💬 צ'אט שדכנים <span class="comm-tabs__badge">3</span></label>
+          <label class="comm-tabs__label" for="tab-system">🔔 הודעות מערכת <span class="comm-tabs__badge">2</span></label>
+        </nav>
+
+        <div class="comm-panels">
+
+          <!-- פורום -->
+          <section class="comm-panel" id="panel-forum">
+            <div class="panel-header panel-header--purple">
+              <span>פורום שדכנים</span>
+              <button type="button" class="panel-header__action">+ אשכול חדש</button>
+            </div>
+            <div class="panel-body">
+              <article class="forum-thread">
+                <div>
+                  <h3 class="forum-thread__title"><a href="#">עדכון פרמטרים לבחורות מגזר ספרדי</a></h3>
+                  <p class="forum-thread__excerpt">דיון על שדות חדשים בכרטיס בחורה וסינון לפי קהילה. מעניין לשמוע מה עובד אצלכם...</p>
+                  <div class="forum-thread__meta">
+                    <span class="forum-tag forum-tag--tips">טיפים</span>
+                    <span>גב' רחל לוי</span>
+                    <span>לפני שעה</span>
+                  </div>
+                </div>
+                <div class="forum-thread__stats"><strong>14</strong> תגובות</div>
+              </article>
+              <article class="forum-thread">
+                <div>
+                  <h3 class="forum-thread__title"><a href="#">הלכות שידוכים — מתי מותר לשתף מידע?</a></h3>
+                  <p class="forum-thread__excerpt">סיכום שיעור מהרב כהן. חשוב לכל השדכנים במערכת...</p>
+                  <div class="forum-thread__meta">
+                    <span class="forum-tag forum-tag--halacha">הלכה</span>
+                    <span>הרב י. כהן</span>
+                    <span>אתמול</span>
+                  </div>
+                </div>
+                <div class="forum-thread__stats"><strong>28</strong> תגובות</div>
+              </article>
+              <article class="forum-thread">
+                <div>
+                  <h3 class="forum-thread__title"><a href="#">המלצה על בחור מפוניבז' — מי מכיר?</a></h3>
+                  <p class="forum-thread__excerpt">מחפש בירורים על משפחת X. מישהו יכול לעזור?</p>
+                  <div class="forum-thread__meta">
+                    <span class="forum-tag forum-tag--general">כללי</span>
+                    <span>שדכן אברהם</span>
+                    <span>לפני 3 ימים</span>
+                  </div>
+                </div>
+                <div class="forum-thread__stats"><strong>7</strong> תגובות</div>
+              </article>
+              <article class="forum-thread">
+                <div>
+                  <h3 class="forum-thread__title"><a href="#">שימוש במערכת — ייצוא PDF מכרטיס</a></h3>
+                  <p class="forum-thread__excerpt">מדריך קצר איך לייצא כרטיס בחור/בחורה ל-PDF ולשלוח להורים.</p>
+                  <div class="forum-thread__meta">
+                    <span class="forum-tag forum-tag--tips">טיפים</span>
+                    <span>צוות המערכת</span>
+                    <span>05/05/2026</span>
+                  </div>
+                </div>
+                <div class="forum-thread__stats"><strong>19</strong> תגובות</div>
+              </article>
+            </div>
+          </section>
+
+          <!-- צ'אט -->
+          <section class="comm-panel" id="panel-chat">
+            <div class="panel-header">
+              <span>צ'אט שדכנים — שיחות אישיות</span>
+              <button type="button" class="panel-header__action">+ שדכן חדש</button>
+            </div>
+            <div class="panel-body">
+              <div class="chat-layout">
+                <div class="chat-contacts">
+                  <input type="search" class="chat-contacts__search" placeholder="חפש שדכן..." aria-label="חיפוש שדכן" />
+                  <a href="#" class="chat-contact chat-contact--active">
+                    <span class="chat-contact__avatar">כ</span>
+                    <span class="chat-contact__info">
+                      <span class="chat-contact__name">הרב כהן</span>
+                      <span class="chat-contact__preview">יש בחור מעולה מפוניבז'...</span>
+                    </span>
+                    <span class="chat-contact__meta">
+                      <span class="chat-contact__time">14:22</span>
+                      <span class="chat-contact__badge">1</span>
+                    </span>
+                  </a>
+                  <a href="#" class="chat-contact">
+                    <span class="chat-contact__avatar chat-contact__avatar--pink">ר</span>
+                    <span class="chat-contact__info">
+                      <span class="chat-contact__name">גב' רחל לוי</span>
+                      <span class="chat-contact__preview">תודה, אבדוק את הבחורה</span>
+                    </span>
+                    <span class="chat-contact__meta">
+                      <span class="chat-contact__time">אתמול</span>
+                    </span>
+                  </a>
+                  <a href="#" class="chat-contact">
+                    <span class="chat-contact__avatar">מ</span>
+                    <span class="chat-contact__info">
+                      <span class="chat-contact__name">שדכן משה</span>
+                      <span class="chat-contact__preview">אני מכיר את המג"ש, אשמח לעזור</span>
+                    </span>
+                    <span class="chat-contact__meta">
+                      <span class="chat-contact__time">15/05</span>
+                    </span>
+                  </a>
+                  <a href="#" class="chat-contact">
+                    <span class="chat-contact__avatar">א</span>
+                    <span class="chat-contact__info">
+                      <span class="chat-contact__name">שדכן אברהם</span>
+                      <span class="chat-contact__preview">שלחתי לך פרטים בפרטי</span>
+                    </span>
+                    <span class="chat-contact__meta">
+                      <span class="chat-contact__time">12/05</span>
+                      <span class="chat-contact__badge">2</span>
+                    </span>
+                  </a>
+                  <a href="#" class="chat-contact">
+                    <span class="chat-contact__avatar chat-contact__avatar--pink">ש</span>
+                    <span class="chat-contact__info">
+                      <span class="chat-contact__name">גב' שרה</span>
+                      <span class="chat-contact__preview">מחפשת בחורה ליטאית?</span>
+                    </span>
+                    <span class="chat-contact__meta">
+                      <span class="chat-contact__time">08/05</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="chat-main">
+                  <div class="chat-main__header">
+                    <span class="chat-main__avatar">כ</span>
+                    <span class="chat-main__name">הרב כהן</span>
+                    <span class="chat-main__status">פעיל</span>
+                  </div>
+                  <div class="chat-messages">
+                    <div class="chat-msg chat-msg--other">
+                      שלום, יש בחור מעולה מפוניבז', משפחה מכובדת. מחפש בחורה מגזר ליטאי — יש לך משהו מתאים?
+                      <div class="chat-msg__time">14:10</div>
+                    </div>
+                    <div class="chat-msg chat-msg--self">
+                      שלום הרב, כן — יש לי בחורה מתאימה, שרה לוי, 19.5, סמינר בית מלכה. אשמח לשלוח פרטים.
+                      <div class="chat-msg__time">14:18</div>
+                    </div>
+                    <div class="chat-msg chat-msg--other">
+                      מצוין, שלח בבקשה. גם אשמח לדעת על המשפחה.
+                      <div class="chat-msg__time">14:22</div>
+                    </div>
+                  </div>
+                  <div class="chat-input-row">
+                    <input type="text" class="chat-input" placeholder="כתוב הודעה להרב כהן..." aria-label="הודעה חדשה" />
+                    <button type="button" class="chat-send">שלח</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- הודעות מערכת -->
+          <section class="comm-panel" id="panel-system">
+            <div class="panel-header panel-header--grey">
+              <span>הודעות מערכת</span>
+              <button type="button" class="panel-header__action">סמן הכל כנקרא</button>
+            </div>
+            <div class="panel-body">
+              <article class="sys-msg sys-msg--unread">
+                <div class="sys-msg__icon sys-msg__icon--success">✓</div>
+                <div>
+                  <div class="sys-msg__title">3 הצעות חדשות נוצרו</div>
+                  <p class="sys-msg__text">המערכת יצרה 3 הצעות על בסיס ניתוח לילה — ממתינות לבדיקה בדשבורד.</p>
+                </div>
+                <time class="sys-msg__time">אתמול</time>
+              </article>
+              <article class="sys-msg sys-msg--unread">
+                <div class="sys-msg__icon sys-msg__icon--info">ℹ</div>
+                <div>
+                  <div class="sys-msg__title">תזכורת: 3 משימות באיחור</div>
+                  <p class="sys-msg__text">יש משימות שלא טופלו בזמן. עבור לדף משימות לפרטים.</p>
+                </div>
+                <time class="sys-msg__time">היום, 09:00</time>
+              </article>
+              <article class="sys-msg">
+                <div class="sys-msg__icon sys-msg__icon--update">↑</div>
+                <div>
+                  <div class="sys-msg__title">עדכון גרסה 2.1</div>
+                  <p class="sys-msg__text">שיפורים בייצוא PDF, סינון מהיר במאגר בנים/בנות, ותיקוני באגים.</p>
+                </div>
+                <time class="sys-msg__time">28/05/2026</time>
+              </article>
+              <article class="sys-msg">
+                <div class="sys-msg__icon sys-msg__icon--warn">!</div>
+                <div>
+                  <div class="sys-msg__title">9 פרופילים ללא עדכון</div>
+                  <p class="sys-msg__text">פרופילים שלא עודכנו מעל 30 יום. מומלץ ליצור קשר עם המשפחות.</p>
+                </div>
+                <time class="sys-msg__time">25/05/2026</time>
+              </article>
+              <article class="sys-msg">
+                <div class="sys-msg__icon sys-msg__icon--info">ℹ</div>
+                <div>
+                  <div class="sys-msg__title">גיבוי אוטומטי הושלם</div>
+                  <p class="sys-msg__text">גיבוי יומי של המאגר הושלם בהצלחה בשעה 03:00.</p>
+                </div>
+                <time class="sys-msg__time">01/06/2026, 03:15</time>
+              </article>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>

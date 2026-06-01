@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הצעות — לוח שדכנים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site-layout.css" />
+  <link rel="stylesheet" href="offers.css" />
+</head>
+<body>
+  <div class="site">
+    <main class="site-main">
+      <div class="offers-page">
+
+        <section class="offers-hero">
+          <div class="offers-hero__text">
+            <h1 class="offers-hero__title">ניהול הצעות</h1>
+            <p class="offers-hero__subtitle">מעקב אחר הצעות שידוך, סטטוס, בירורים, פגישות ושיוך לבחור ולבחורה</p>
+          </div>
+          <button type="button" class="offers-hero__btn">+ הצעה חדשה</button>
+        </section>
+
+        <section class="offers-stats">
+          <article class="offers-stat offers-stat--active">
+            <div class="offers-stat__label">הצעות פעילות</div>
+            <div class="offers-stat__value">12</div>
+            <div class="offers-stat__hint">בשלבים שונים של תהליך</div>
+          </article>
+          <article class="offers-stat offers-stat--pending">
+            <div class="offers-stat__label">ממתינות לתשובה</div>
+            <div class="offers-stat__value">4</div>
+            <div class="offers-stat__hint">מצד אחד או שניהם</div>
+          </article>
+          <article class="offers-stat offers-stat--meeting">
+            <div class="offers-stat__label">פגישות מתוכננות</div>
+            <div class="offers-stat__value">2</div>
+            <div class="offers-stat__hint">בשבוע הקרוב</div>
+          </article>
+          <article class="offers-stat offers-stat--closed">
+            <div class="offers-stat__label">נסגרו החודש</div>
+            <div class="offers-stat__value">5</div>
+            <div class="offers-stat__hint">3 הצלחה · 2 ביטול</div>
+          </article>
+        </section>
+
+        <div class="offers-layout">
+
+          <div class="offers-main">
+
+            <div class="offers-filters-wrap">
+              <div class="offers-filters-header">סינון וחיפוש</div>
+              <div class="offers-filters">
+                <div class="filter-group filter-group--wide">
+                  <label class="filter-group__label" for="offer-search">חיפוש</label>
+                  <input type="search" id="offer-search" placeholder="חפש לפי מספר הצעה, שם בחור / בחורה..." />
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-offer-status">סטטוס</label>
+                  <select id="filter-offer-status">
+                    <option value="">הכל</option>
+                    <option>חדשה</option>
+                    <option>בבירורים</option>
+                    <option>אושרה בצד אחד</option>
+                    <option>אושרה בשני הצדדים</option>
+                    <option>פגישה</option>
+                    <option>נסגרה</option>
+                    <option>בוטלה</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-shadchan">שדכן</label>
+                  <select id="filter-shadchan">
+                    <option value="">הכל</option>
+                    <option>שדכן דוד</option>
+                    <option>שדכן משה</option>
+                    <option>גב' רחל</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-score">ציון התאמה</label>
+                  <select id="filter-score">
+                    <option value="">הכל</option>
+                    <option>90% ומעלה</option>
+                    <option>80%–89%</option>
+                    <option>מתחת ל-80%</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-group__label" for="filter-source">מקור</label>
+                  <select id="filter-source">
+                    <option value="">הכל</option>
+                    <option>ידני</option>
+                    <option>המלצת מערכת</option>
+                  </select>
+                </div>
+                <button type="button" class="filter-btn">סנן</button>
+                <button type="button" class="filter-btn filter-btn--ghost">נקה</button>
+              </div>
+            </div>
+
+            <div class="offers-table-wrap">
+              <div class="offers-table-header">
+                <span>רשימת הצעות</span>
+                <span class="offers-table-header__count">12 הצעות פעילות</span>
+              </div>
+              <div class="offers-table-body">
+                <table class="offers-table">
+                  <thead>
+                    <tr>
+                      <th>מס' הצעה</th>
+                      <th>בחור / בחורה</th>
+                      <th>ציון</th>
+                      <th>סטטוס</th>
+                      <th>שלב / עדכון</th>
+                      <th>שדכן</th>
+                      <th>פעולות</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1247</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> ראובן כהן, 20.5
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> שרה לוי, 19.5
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--high">
+                          <span class="match-score-pill__value">94%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--meeting">פגישה</span></td>
+                      <td>
+                        <div class="offer-stage">תיאום פגישה</div>
+                        <div class="offer-date offer-date--recent">עודכן היום, 14:30</div>
+                      </td>
+                      <td><span class="shadchan-name">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1250</span>
+                        <span class="offer-id__auto">המלצת מערכת</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> ראובן כהן, 20.5
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> שרה לוי, 19.5
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--high">
+                          <span class="match-score-pill__value">94%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--both">אושרה בשני הצדדים</span></td>
+                      <td>
+                        <div class="offer-stage">ממתין לתיאום פגישה</div>
+                        <div class="offer-date offer-date--recent">עודכן אתמול</div>
+                      </td>
+                      <td><span class="shadchan-name">שדכן משה</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1243</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> יוסף גולד, 21
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> רבקה שפירא, 20
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--high">
+                          <span class="match-score-pill__value">89%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--check">בבירורים</span></td>
+                      <td>
+                        <div class="offer-stage">בירור אצל מג"ש</div>
+                        <div class="offer-date">עודכן 30/05/2026</div>
+                      </td>
+                      <td><span class="shadchan-name">גב' רחל</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1238</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> דוד פרידמן, 22
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> מירים כהן, 21
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill">
+                          <span class="match-score-pill__value">85%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--one-side">אושרה בצד אחד</span></td>
+                      <td>
+                        <div class="offer-stage">ממתין לתשובת צד הבחורה</div>
+                        <div class="offer-date">עודכן 28/05/2026</div>
+                      </td>
+                      <td><span class="shadchan-name">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1231</span>
+                        <span class="offer-id__auto">המלצת מערכת</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> אהרון לוי, 23
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> לאה גולד, 22
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--low">
+                          <span class="match-score-pill__value">78%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--new">חדשה</span></td>
+                      <td>
+                        <div class="offer-stage">נפתחה — טרם נשלחה</div>
+                        <div class="offer-date offer-date--recent">נוצרה היום</div>
+                      </td>
+                      <td><span class="shadchan-name">שדכן משה</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1189</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> דוד פרידמן, 22
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> רבקה שפירא, 20
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--high">
+                          <span class="match-score-pill__value">91%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--check">בבירורים</span></td>
+                      <td>
+                        <div class="offer-stage">שליחת סיכום להורים</div>
+                        <div class="offer-date">עודכן 27/05/2026</div>
+                      </td>
+                      <td><span class="shadchan-name">גב' רחל</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1156</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> משה שטיין, 24
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> חנה רוזן, 23
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill">
+                          <span class="match-score-pill__value">82%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--closed">נסגרה</span></td>
+                      <td>
+                        <div class="offer-stage">הסתיים בהצלחה</div>
+                        <div class="offer-date">נסגר 15/05/2026</div>
+                      </td>
+                      <td><span class="shadchan-name">שדכן דוד</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="offer-id">#1142</span>
+                      </td>
+                      <td>
+                        <div class="offer-pair">
+                          <a href="boy-profile.html" class="person-link person-link--boy">
+                            <span class="person-link__label">בחור</span> יעקב כהן, 21
+                          </a>
+                          <a href="girl-profile.html" class="person-link person-link--girl">
+                            <span class="person-link__label">בחורה</span> שרה לוי, 19.5
+                          </a>
+                        </div>
+                      </td>
+                      <td>
+                        <span class="match-score-pill match-score-pill--low">
+                          <span class="match-score-pill__value">76%</span>
+                          <span class="match-score-pill__label">התאמה</span>
+                        </span>
+                      </td>
+                      <td><span class="offer-status offer-status--cancel">בוטלה</span></td>
+                      <td>
+                        <div class="offer-stage">צד הבחורה דחה</div>
+                        <div class="offer-date">בוטלה 10/05/2026</div>
+                      </td>
+                      <td><span class="shadchan-name">גב' רחל</span></td>
+                      <td>
+                        <div class="row-actions">
+                          <button type="button" class="row-action" title="פתח הצעה">↗</button>
+                          <button type="button" class="row-action" title="עריכה">✎</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+
+          <aside class="offers-sidebar">
+            <div class="sidebar-block">
+              <div class="sidebar-block__header sidebar-block__header--green">דורשות טיפול</div>
+              <div class="sidebar-block__body">
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">#1247 — ראובן × שרה</div>
+                  <div class="mini-offer__meta">
+                    <span class="offer-status offer-status--meeting">פגישה</span>
+                    <span>לתאם היום</span>
+                  </div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">#1238 — דוד × מירים</div>
+                  <div class="mini-offer__meta">
+                    <span class="offer-status offer-status--one-side">צד אחד</span>
+                    <span>ממתין 4 ימים</span>
+                  </div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">#1231 — אהרון × לאה</div>
+                  <div class="mini-offer__meta">
+                    <span class="offer-status offer-status--new">חדשה</span>
+                    <span>טרם נשלחה</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <div class="sidebar-block__header">לפי סטטוס</div>
+              <div class="sidebar-block__body">
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">בבירורים</div>
+                  <div class="mini-offer__meta"><strong>3</strong> הצעות</div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">אושרה בצד אחד</div>
+                  <div class="mini-offer__meta"><strong>2</strong> הצעות</div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">פגישה / אושרה</div>
+                  <div class="mini-offer__meta"><strong>4</strong> הצעות</div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">חדשות</div>
+                  <div class="mini-offer__meta"><strong>1</strong> הצעה</div>
+                </article>
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <div class="sidebar-block__header">המלצות מערכת חדשות</div>
+              <div class="sidebar-block__body">
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">ראובן כהן × שרה לוי</div>
+                  <div class="mini-offer__meta">
+                    <span class="match-score-pill__value" style="font-size:12px;color:#388e3c;">94%</span>
+                    <span>ממתין לפתיחה</span>
+                  </div>
+                </article>
+                <article class="mini-offer">
+                  <div class="mini-offer__pair">יוסף גולד × רבקה שפירא</div>
+                  <div class="mini-offer__meta">
+                    <span class="match-score-pill__value" style="font-size:12px;color:#388e3c;">89%</span>
+                    <span>ממתין לפתיחה</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="site-layout.js"></script>
+</body>
+</html>
